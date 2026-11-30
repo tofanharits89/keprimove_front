@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KepriMove - Strava Activity Monitoring & Dashboard</title>
+    <!-- Google Fonts: Geist & Geist Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&family=Geist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN with KepriMove Theme Config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        strava: {
+                            DEFAULT: '#FC4C02',
+                            hover: '#E34402',
+                            light: '#FFF5F0'
+                        },
+                        maritime: {
+                            DEFAULT: '#0A3656',
+                            hover: '#072740',
+                            light: '#EBF3F9'
+                        },
+                        slate: {
+                            dark: '#0F172A',
+                            card: '#FFFFFF',
+                            muted: '#64748B',
+                            border: '#E2E8F0',
+                            bg: '#F8FAFC'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Geist', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+                        mono: ['Geist Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Geist', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #F8FAFC;
+            color: #0F172A;
+            margin: 0;
+        }
+        .metric-number, .tabular-nums {
+            font-family: 'Geist Mono', monospace;
+            font-variant-numeric: tabular-nums;
+        }
+    </style>
+    <link rel="rust" data-wasm-opt="z" />
+</head>
+<body class="min-h-screen antialiased flex flex-col">
+    <div id="root"></div>
+</body>
+</html>

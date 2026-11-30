@@ -1,0 +1,9 @@
+# Hasil kompilasi WebAssembly (WASM)
+target/
+
+# Folder bundle output Trunk / HTML
+dist/
+
+# File editor
+.vscode/
+.idea/
